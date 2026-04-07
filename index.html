@@ -1,0 +1,1632 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SmartWeb — Création de Sites Web Professionnels au Maroc | مواقع احترافية</title>
+  <meta name="description" content="SmartWeb: Agence de création de sites web professionnels au Maroc. Sites vitrines pour commerces, restaurants, salons de beauté, cliniques. À partir de 1500 DH. Contactez-nous sur WhatsApp!" />
+  <meta name="keywords" content="création site web Maroc, site internet professionnel Maroc, site web commerce Maroc, SmartWeb, site web pas cher Maroc, agence web Marrakech, موقع الكتروني المغرب" />
+  <meta name="author" content="SmartWeb" />
+  <meta property="og:title" content="SmartWeb — Sites Web Professionnels au Maroc" />
+  <meta property="og:description" content="Boostez votre commerce avec un site web professionnel. À partir de 1500 DH." />
+  <meta property="og:type" content="website" />
+  <meta name="robots" content="index, follow" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;900&family=DM+Sans:wght@300;400;500;600&family=Amiri:wght@400;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --black: #0a0a0a;
+      --white: #fafafa;
+      --gold: #c9a84c;
+      --gold-light: #e8c97e;
+      --gold-dark: #9a7a2e;
+      --cream: #f5f0e8;
+      --dark-gray: #1a1a1a;
+      --mid-gray: #2e2e2e;
+      --light-gray: #888;
+      --text-muted: #aaa;
+      --transition: 0.35s cubic-bezier(0.4,0,0.2,1);
+      --shadow: 0 20px 60px rgba(0,0,0,0.35);
+      --radius: 16px;
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; font-size: 16px; }
+    body {
+      font-family: 'DM Sans', sans-serif;
+      background: var(--black);
+      color: var(--white);
+      overflow-x: hidden;
+      line-height: 1.7;
+    }
+    .ar { font-family: 'Amiri', serif; direction: rtl; }
+    h1,h2,h3,h4 { font-family: 'Playfair Display', serif; line-height: 1.2; }
+    a { color: inherit; text-decoration: none; }
+    img { max-width: 100%; display: block; }
+    .container { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+    .gold { color: var(--gold); }
+    .tag {
+      display: inline-block;
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--gold);
+      border: 1px solid var(--gold-dark);
+      padding: 6px 14px;
+      border-radius: 50px;
+      margin-bottom: 20px;
+      background: rgba(201,168,76,0.07);
+    }
+    .btn {
+      display: inline-flex; align-items: center; gap: 10px;
+      padding: 16px 32px; border-radius: 50px; font-weight: 600;
+      font-size: 0.95rem; cursor: pointer; transition: var(--transition);
+      border: none; text-decoration: none; white-space: nowrap;
+    }
+    .btn-gold {
+      background: linear-gradient(135deg, var(--gold), var(--gold-dark));
+      color: var(--black);
+      box-shadow: 0 8px 30px rgba(201,168,76,0.35);
+    }
+    .btn-gold:hover { transform: translateY(-3px); box-shadow: 0 14px 40px rgba(201,168,76,0.55); }
+    .btn-outline {
+      background: transparent; color: var(--white);
+      border: 1.5px solid rgba(255,255,255,0.3);
+    }
+    .btn-outline:hover { border-color: var(--gold); color: var(--gold); transform: translateY(-2px); }
+    .btn-wa {
+      background: linear-gradient(135deg, #25d366, #128c7e);
+      color: #fff;
+      box-shadow: 0 8px 30px rgba(37,211,102,0.35);
+    }
+    .btn-wa:hover { transform: translateY(-3px); box-shadow: 0 14px 40px rgba(37,211,102,0.5); }
+    .section-title {
+      font-size: clamp(2rem, 4vw, 3rem); font-weight: 700;
+      margin-bottom: 16px; line-height: 1.2;
+    }
+    .section-sub { color: var(--text-muted); font-size: 1.05rem; max-width: 580px; margin-bottom: 50px; }
+    .divider {
+      width: 60px; height: 3px;
+      background: linear-gradient(90deg, var(--gold), transparent);
+      margin: 16px 0 28px;
+      border-radius: 2px;
+    }
+
+    /* ─── NOISE OVERLAY ─── */
+    body::before {
+      content: '';
+      position: fixed; inset: 0;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.04'/%3E%3C/svg%3E");
+      pointer-events: none; z-index: 9999; opacity: 0.3;
+    }
+
+    /* ─── NAVBAR ─── */
+    nav {
+      position: fixed; top: 0; left: 0; right: 0; z-index: 1000;
+      padding: 18px 0;
+      transition: var(--transition);
+    }
+    nav.scrolled {
+      background: rgba(10,10,10,0.92);
+      backdrop-filter: blur(20px);
+      border-bottom: 1px solid rgba(201,168,76,0.15);
+      padding: 12px 0;
+    }
+    .nav-inner {
+      display: flex; align-items: center; justify-content: space-between;
+    }
+    .logo {
+      display: flex; align-items: center; gap: 10px;
+      font-family: 'Playfair Display', serif;
+      font-size: 1.6rem; font-weight: 900;
+      letter-spacing: -0.02em;
+    }
+    .logo-icon {
+      width: 38px; height: 38px;
+      background: linear-gradient(135deg, var(--gold), var(--gold-dark));
+      border-radius: 10px;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1.1rem; color: var(--black); font-weight: 900;
+    }
+    .logo span { color: var(--gold); }
+    .nav-links {
+      display: flex; align-items: center; gap: 32px;
+      list-style: none;
+    }
+    .nav-links a {
+      font-size: 0.9rem; font-weight: 500;
+      color: rgba(255,255,255,0.75);
+      transition: var(--transition);
+      position: relative;
+    }
+    .nav-links a::after {
+      content: ''; position: absolute; bottom: -4px; left: 0;
+      width: 0; height: 1.5px;
+      background: var(--gold);
+      transition: var(--transition);
+    }
+    .nav-links a:hover { color: var(--gold); }
+    .nav-links a:hover::after { width: 100%; }
+    .nav-right { display: flex; align-items: center; gap: 16px; }
+    .lang-switch {
+      display: flex; gap: 6px;
+    }
+    .lang-btn {
+      padding: 5px 10px; border-radius: 6px; font-size: 0.78rem;
+      font-weight: 600; cursor: pointer; border: 1px solid rgba(255,255,255,0.15);
+      background: transparent; color: rgba(255,255,255,0.6);
+      transition: var(--transition);
+    }
+    .lang-btn.active, .lang-btn:hover {
+      background: var(--gold); color: var(--black); border-color: var(--gold);
+    }
+    .hamburger {
+      display: none; flex-direction: column; gap: 5px;
+      cursor: pointer; padding: 6px; background: none; border: none;
+    }
+    .hamburger span {
+      display: block; width: 24px; height: 2px;
+      background: var(--white); border-radius: 2px; transition: var(--transition);
+    }
+    .mobile-menu {
+      display: none; position: fixed; inset: 0;
+      background: var(--black); z-index: 999;
+      flex-direction: column; align-items: center; justify-content: center; gap: 32px;
+    }
+    .mobile-menu.open { display: flex; }
+    .mobile-menu a { font-size: 1.5rem; font-weight: 600; color: var(--white); }
+    .mobile-menu a:hover { color: var(--gold); }
+    .mobile-close {
+      position: absolute; top: 24px; right: 24px;
+      background: none; border: none; color: var(--white);
+      font-size: 2rem; cursor: pointer;
+    }
+
+    /* ─── HERO ─── */
+    #hero {
+      min-height: 100vh;
+      display: flex; align-items: center;
+      position: relative; overflow: hidden;
+      padding: 120px 0 80px;
+    }
+    .hero-bg {
+      position: absolute; inset: 0;
+      background: radial-gradient(ellipse 80% 60% at 60% 40%, rgba(201,168,76,0.10) 0%, transparent 70%),
+                  radial-gradient(ellipse 40% 40% at 20% 80%, rgba(201,168,76,0.06) 0%, transparent 60%),
+                  var(--black);
+    }
+    .hero-grid {
+      display: grid; grid-template-columns: 1fr 1fr;
+      gap: 60px; align-items: center; position: relative; z-index: 1;
+    }
+    .hero-badge {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: rgba(201,168,76,0.10);
+      border: 1px solid rgba(201,168,76,0.25);
+      padding: 8px 16px; border-radius: 50px; font-size: 0.82rem;
+      color: var(--gold); margin-bottom: 28px; font-weight: 500;
+    }
+    .hero-badge span { width: 6px; height: 6px; border-radius: 50%; background: var(--gold); display: block; animation: pulse 1.5s infinite; }
+    @keyframes pulse { 0%,100%{opacity:1;transform:scale(1)} 50%{opacity:0.5;transform:scale(1.3)} }
+    .hero-title {
+      font-size: clamp(2.4rem, 5.5vw, 4.2rem);
+      font-weight: 900; line-height: 1.1; margin-bottom: 24px;
+    }
+    .hero-title em { font-style: normal; color: var(--gold); display: block; }
+    .hero-desc { font-size: 1.1rem; color: var(--text-muted); margin-bottom: 40px; max-width: 480px; }
+    .hero-cta { display: flex; gap: 14px; flex-wrap: wrap; }
+    .hero-stats {
+      display: flex; gap: 36px; margin-top: 52px;
+      padding-top: 36px; border-top: 1px solid rgba(255,255,255,0.08);
+    }
+    .stat-num {
+      font-family: 'Playfair Display', serif;
+      font-size: 2rem; font-weight: 700; color: var(--gold);
+    }
+    .stat-lbl { font-size: 0.82rem; color: var(--text-muted); margin-top: 2px; }
+    .hero-visual {
+      position: relative;
+    }
+    .hero-mockup {
+      position: relative; border-radius: 20px; overflow: hidden;
+      box-shadow: var(--shadow), 0 0 0 1px rgba(201,168,76,0.2);
+      background: var(--dark-gray);
+    }
+    .mockup-bar {
+      background: var(--mid-gray); padding: 12px 16px;
+      display: flex; align-items: center; gap: 8px;
+    }
+    .mockup-dot { width: 10px; height: 10px; border-radius: 50%; }
+    .mockup-content {
+      height: 320px;
+      background: linear-gradient(145deg, #1a1a1a, #111);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 4rem;
+      position: relative; overflow: hidden;
+    }
+    .mockup-content::before {
+      content: '';
+      position: absolute; inset: 0;
+      background: linear-gradient(135deg, rgba(201,168,76,0.1) 0%, transparent 60%);
+    }
+    .floating-card {
+      position: absolute; background: var(--dark-gray);
+      border: 1px solid rgba(201,168,76,0.2); border-radius: 14px;
+      padding: 14px 18px; box-shadow: var(--shadow);
+      font-size: 0.85rem;
+    }
+    .fc1 { bottom: -20px; left: -30px; }
+    .fc2 { top: 20px; right: -25px; }
+    .fc-icon { font-size: 1.4rem; margin-bottom: 4px; }
+    .fc-title { font-weight: 700; font-size: 0.9rem; }
+    .fc-sub { color: var(--text-muted); font-size: 0.78rem; }
+
+    /* ─── ABOUT ─── */
+    #about {
+      padding: 110px 0;
+      background: var(--dark-gray);
+      position: relative;
+    }
+    #about::before {
+      content: '';
+      position: absolute; top: 0; left: 0; right: 0; height: 1px;
+      background: linear-gradient(90deg, transparent, var(--gold), transparent);
+    }
+    .about-grid {
+      display: grid; grid-template-columns: 1fr 1fr;
+      gap: 70px; align-items: center;
+    }
+    .about-img-wrap {
+      position: relative;
+    }
+    .about-img {
+      width: 100%; border-radius: 20px; overflow: hidden;
+      background: var(--mid-gray);
+      height: 420px; display: flex; align-items: center; justify-content: center;
+      font-size: 6rem;
+      box-shadow: var(--shadow);
+    }
+    .about-badge {
+      position: absolute; bottom: -18px; right: -18px;
+      background: linear-gradient(135deg, var(--gold), var(--gold-dark));
+      color: var(--black); border-radius: 14px; padding: 18px 22px;
+      text-align: center; font-weight: 700;
+    }
+    .about-badge .num {
+      font-family: 'Playfair Display', serif;
+      font-size: 2.2rem; line-height: 1; display: block;
+    }
+    .about-badge .lbl { font-size: 0.78rem; margin-top: 2px; }
+    .about-text .section-title { margin-bottom: 12px; }
+    .about-features { margin-top: 30px; display: flex; flex-direction: column; gap: 18px; }
+    .af-item {
+      display: flex; gap: 16px; align-items: flex-start;
+    }
+    .af-icon {
+      width: 42px; height: 42px; flex-shrink: 0;
+      background: rgba(201,168,76,0.1); border-radius: 10px;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1.1rem; border: 1px solid rgba(201,168,76,0.2);
+    }
+    .af-title { font-weight: 700; margin-bottom: 3px; }
+    .af-desc { font-size: 0.88rem; color: var(--text-muted); }
+
+    /* ─── SERVICES ─── */
+    #services { padding: 110px 0; }
+    .services-intro { text-align: center; }
+    .services-intro .section-sub { margin: 0 auto 60px; }
+    .services-intro .divider { margin: 16px auto 28px; }
+    .services-grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 24px; margin-bottom: 60px;
+    }
+    .service-card {
+      background: var(--dark-gray);
+      border: 1px solid rgba(255,255,255,0.07);
+      border-radius: var(--radius); padding: 32px;
+      transition: var(--transition); position: relative; overflow: hidden;
+      cursor: default;
+    }
+    .service-card::before {
+      content: ''; position: absolute; inset: 0;
+      background: linear-gradient(135deg, rgba(201,168,76,0.05) 0%, transparent 60%);
+      opacity: 0; transition: var(--transition);
+    }
+    .service-card:hover { border-color: rgba(201,168,76,0.35); transform: translateY(-6px); box-shadow: 0 24px 50px rgba(0,0,0,0.4); }
+    .service-card:hover::before { opacity: 1; }
+    .service-emoji { font-size: 2.5rem; margin-bottom: 16px; }
+    .service-title { font-family: 'Playfair Display', serif; font-size: 1.25rem; font-weight: 700; margin-bottom: 8px; }
+    .service-niche { font-size: 0.78rem; color: var(--gold); letter-spacing: 0.1em; font-weight: 600; text-transform: uppercase; margin-bottom: 12px; }
+    .service-desc { color: var(--text-muted); font-size: 0.9rem; line-height: 1.7; margin-bottom: 18px; }
+    .service-features { list-style: none; display: flex; flex-direction: column; gap: 8px; }
+    .service-features li {
+      display: flex; gap: 10px; align-items: center;
+      font-size: 0.88rem; color: rgba(255,255,255,0.75);
+    }
+    .service-features li::before { content: '✦'; color: var(--gold); font-size: 0.7rem; flex-shrink: 0; }
+    .service-img {
+      width: 100%; height: 140px; border-radius: 10px; overflow: hidden;
+      margin-bottom: 22px; object-fit: cover;
+      background: var(--mid-gray); display: flex; align-items: center; justify-content: center;
+      font-size: 3.5rem;
+    }
+
+    /* ─── PRICING ─── */
+    #pricing {
+      padding: 110px 0;
+      background: var(--dark-gray);
+      position: relative;
+    }
+    #pricing::before {
+      content: '';
+      position: absolute; top: 0; left: 0; right: 0; height: 1px;
+      background: linear-gradient(90deg, transparent, var(--gold), transparent);
+    }
+    .pricing-intro { text-align: center; }
+    .pricing-intro .divider { margin: 16px auto 28px; }
+    .pricing-grid {
+      display: grid; grid-template-columns: 1fr 1fr; gap: 28px;
+      max-width: 860px; margin: 0 auto;
+    }
+    .pricing-card {
+      border-radius: 20px; padding: 40px 36px;
+      border: 1px solid rgba(255,255,255,0.08);
+      background: var(--black); position: relative; overflow: hidden;
+      transition: var(--transition);
+    }
+    .pricing-card.featured {
+      border-color: var(--gold);
+      background: linear-gradient(145deg, #1a1600, #0a0a0a);
+      box-shadow: 0 0 60px rgba(201,168,76,0.18);
+    }
+    .pricing-card:hover { transform: translateY(-6px); }
+    .pricing-badge {
+      position: absolute; top: 20px; right: 20px;
+      background: var(--gold); color: var(--black);
+      font-size: 0.72rem; font-weight: 700; letter-spacing: 0.1em;
+      text-transform: uppercase; padding: 5px 12px; border-radius: 50px;
+    }
+    .pricing-plan { font-size: 0.8rem; font-weight: 700; letter-spacing: 0.15em; text-transform: uppercase; color: var(--gold); margin-bottom: 14px; }
+    .pricing-price {
+      font-family: 'Playfair Display', serif;
+      font-size: 3.2rem; font-weight: 900; line-height: 1; margin-bottom: 6px;
+    }
+    .pricing-currency { font-size: 1.4rem; vertical-align: top; margin-top: 12px; display: inline-block; }
+    .pricing-period { color: var(--text-muted); font-size: 0.85rem; margin-bottom: 24px; }
+    .pricing-desc { color: var(--text-muted); font-size: 0.9rem; margin-bottom: 28px; line-height: 1.7; }
+    .pricing-list { list-style: none; display: flex; flex-direction: column; gap: 12px; margin-bottom: 32px; }
+    .pricing-list li { display: flex; gap: 10px; font-size: 0.9rem; }
+    .pricing-list li span { color: var(--gold); font-weight: 700; }
+    .pricing-note {
+      text-align: center; margin-top: 32px;
+      color: var(--text-muted); font-size: 0.9rem;
+    }
+    .pricing-note strong { color: var(--gold); }
+
+    /* ─── TESTIMONIALS ─── */
+    #testimonials { padding: 110px 0; }
+    .testi-intro { text-align: center; }
+    .testi-intro .divider { margin: 16px auto 28px; }
+    .testi-grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 22px;
+    }
+    .testi-card {
+      background: var(--dark-gray);
+      border: 1px solid rgba(255,255,255,0.07);
+      border-radius: var(--radius); padding: 30px;
+      transition: var(--transition);
+    }
+    .testi-card:hover { border-color: rgba(201,168,76,0.3); transform: translateY(-4px); }
+    .testi-stars { color: #f0b429; font-size: 1rem; margin-bottom: 14px; letter-spacing: 2px; }
+    .testi-text { font-size: 0.92rem; line-height: 1.75; color: rgba(255,255,255,0.8); margin-bottom: 20px; }
+    .testi-author { display: flex; align-items: center; gap: 12px; }
+    .testi-avatar {
+      width: 42px; height: 42px; border-radius: 50%;
+      background: linear-gradient(135deg, var(--gold), var(--gold-dark));
+      display: flex; align-items: center; justify-content: center;
+      font-weight: 700; font-size: 1rem; color: var(--black); flex-shrink: 0;
+    }
+    .testi-name { font-weight: 700; font-size: 0.92rem; }
+    .testi-role { font-size: 0.78rem; color: var(--text-muted); }
+
+    /* ─── INSTAGRAM ─── */
+    #instagram {
+      padding: 90px 0;
+      background: var(--dark-gray);
+      position: relative;
+    }
+    #instagram::before {
+      content: '';
+      position: absolute; top: 0; left: 0; right: 0; height: 1px;
+      background: linear-gradient(90deg, transparent, var(--gold), transparent);
+    }
+    .insta-intro { text-align: center; margin-bottom: 50px; }
+    .insta-grid {
+      display: grid; grid-template-columns: repeat(6, 1fr); gap: 12px;
+      margin-bottom: 40px;
+    }
+    .insta-item {
+      aspect-ratio: 1; border-radius: 10px;
+      background: var(--mid-gray); display: flex; align-items: center; justify-content: center;
+      font-size: 2rem; overflow: hidden; position: relative;
+      transition: var(--transition); cursor: pointer;
+    }
+    .insta-item:hover { transform: scale(1.05); }
+    .insta-item::after {
+      content: '♥'; position: absolute; inset: 0;
+      background: rgba(201,168,76,0.75); display: flex; align-items: center; justify-content: center;
+      color: var(--black); font-size: 1.5rem;
+      opacity: 0; transition: var(--transition);
+    }
+    .insta-item:hover::after { opacity: 1; }
+    .insta-cta { text-align: center; }
+
+    /* ─── CONTACT ─── */
+    #contact { padding: 110px 0; }
+    .contact-inner {
+      max-width: 700px; margin: 0 auto; text-align: center;
+    }
+    .contact-wa-btn {
+      display: inline-flex; align-items: center; gap: 14px;
+      background: linear-gradient(135deg, #25d366, #128c7e);
+      color: #fff; padding: 22px 48px; border-radius: 60px;
+      font-size: 1.15rem; font-weight: 700;
+      box-shadow: 0 10px 40px rgba(37,211,102,0.35);
+      transition: var(--transition); margin: 10px;
+    }
+    .contact-wa-btn:hover { transform: translateY(-4px) scale(1.03); box-shadow: 0 18px 50px rgba(37,211,102,0.5); }
+    .contact-wa-icon { font-size: 1.8rem; }
+    .contact-info { margin-top: 50px; display: flex; justify-content: center; gap: 40px; flex-wrap: wrap; }
+    .ci-item { text-align: center; }
+    .ci-icon { font-size: 1.8rem; margin-bottom: 8px; }
+    .ci-label { font-size: 0.78rem; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 4px; }
+    .ci-value { font-weight: 700; color: var(--gold); }
+
+    /* ─── FOOTER ─── */
+    footer {
+      padding: 60px 0 30px;
+      background: #050505;
+      border-top: 1px solid rgba(201,168,76,0.15);
+    }
+    .footer-grid {
+      display: grid; grid-template-columns: 2fr 1fr 1fr;
+      gap: 50px; margin-bottom: 50px;
+    }
+    .footer-brand p { color: var(--text-muted); font-size: 0.9rem; margin-top: 14px; max-width: 300px; line-height: 1.8; }
+    .footer-social { display: flex; gap: 12px; margin-top: 20px; }
+    .social-btn {
+      width: 40px; height: 40px; border-radius: 10px;
+      background: var(--dark-gray); border: 1px solid rgba(255,255,255,0.1);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1rem; transition: var(--transition); cursor: pointer; text-decoration: none;
+    }
+    .social-btn:hover { background: var(--gold); border-color: var(--gold); transform: translateY(-3px); }
+    .footer-col h4 { font-size: 0.95rem; font-weight: 700; margin-bottom: 18px; color: var(--white); }
+    .footer-links { list-style: none; display: flex; flex-direction: column; gap: 10px; }
+    .footer-links a { font-size: 0.87rem; color: var(--text-muted); transition: var(--transition); }
+    .footer-links a:hover { color: var(--gold); padding-left: 4px; }
+    .footer-bottom {
+      border-top: 1px solid rgba(255,255,255,0.07);
+      padding-top: 24px; display: flex; justify-content: space-between;
+      align-items: center; flex-wrap: gap; font-size: 0.83rem; color: var(--text-muted);
+    }
+    .footer-bottom a { color: var(--gold); }
+
+    /* ─── FLOATING WA ─── */
+    .floating-wa {
+      position: fixed; bottom: 28px; right: 28px; z-index: 9000;
+      width: 60px; height: 60px; border-radius: 50%;
+      background: linear-gradient(135deg, #25d366, #128c7e);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1.8rem; box-shadow: 0 6px 30px rgba(37,211,102,0.5);
+      transition: var(--transition); cursor: pointer;
+      animation: floatBounce 3s ease-in-out infinite;
+      text-decoration: none;
+    }
+    .floating-wa:hover { transform: scale(1.12); box-shadow: 0 10px 40px rgba(37,211,102,0.7); animation: none; }
+    @keyframes floatBounce { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-6px)} }
+    .floating-wa-tooltip {
+      position: absolute; right: 72px; background: var(--dark-gray);
+      color: var(--white); padding: 8px 14px; border-radius: 8px;
+      font-size: 0.82rem; white-space: nowrap;
+      border: 1px solid rgba(201,168,76,0.2);
+      opacity: 0; transition: var(--transition); pointer-events: none;
+    }
+    .floating-wa:hover .floating-wa-tooltip { opacity: 1; }
+
+    /* ─── SCROLL ANIMATIONS ─── */
+    .fade-up {
+      opacity: 0; transform: translateY(35px);
+      transition: opacity 0.7s ease, transform 0.7s ease;
+    }
+    .fade-up.visible { opacity: 1; transform: translateY(0); }
+    .fade-left { opacity: 0; transform: translateX(-35px); transition: opacity 0.7s ease, transform 0.7s ease; }
+    .fade-left.visible { opacity: 1; transform: translateX(0); }
+    .fade-right { opacity: 0; transform: translateX(35px); transition: opacity 0.7s ease, transform 0.7s ease; }
+    .fade-right.visible { opacity: 1; transform: translateX(0); }
+    .delay-1 { transition-delay: 0.1s; }
+    .delay-2 { transition-delay: 0.2s; }
+    .delay-3 { transition-delay: 0.3s; }
+    .delay-4 { transition-delay: 0.4s; }
+    .delay-5 { transition-delay: 0.5s; }
+
+    /* ─── MOROCCAN ORNAMENT ─── */
+    .ornament {
+      text-align: center; color: rgba(201,168,76,0.35);
+      font-size: 1.6rem; letter-spacing: 12px; margin-bottom: 18px;
+    }
+
+    /* ─── RESPONSIVE ─── */
+    @media(max-width:960px) {
+      .hero-grid { grid-template-columns: 1fr; gap: 50px; }
+      .hero-visual { display: none; }
+      .about-grid { grid-template-columns: 1fr; }
+      .about-img-wrap { max-width: 400px; margin: 0 auto; }
+      .pricing-grid { grid-template-columns: 1fr; max-width: 440px; }
+      .footer-grid { grid-template-columns: 1fr; gap: 30px; }
+      .insta-grid { grid-template-columns: repeat(3, 1fr); }
+    }
+    @media(max-width:768px) {
+      .nav-links { display: none; }
+      .nav-right .btn { display: none; }
+      .hamburger { display: flex; }
+      .services-grid { grid-template-columns: 1fr; }
+      .hero-stats { gap: 24px; flex-wrap: wrap; }
+      .contact-info { gap: 24px; }
+    }
+    @media(max-width:480px) {
+      .insta-grid { grid-template-columns: repeat(2,1fr); }
+      .testi-grid { grid-template-columns: 1fr; }
+      .contact-wa-btn { padding: 18px 30px; font-size: 1rem; }
+    }
+
+    /* ─── LANGUAGE CONTENT ─── */
+    [data-lang] { display: none; }
+    .lang-fr [data-lang="fr"] { display: block; }
+    .lang-en [data-lang="en"] { display: block; }
+    .lang-ar [data-lang="ar"] { display: block; }
+    .lang-fr .inline-lang-fr,
+    .lang-en .inline-lang-en,
+    .lang-ar .inline-lang-ar { display: inline; }
+    .inline-lang { display: none; }
+    body.lang-fr { direction: ltr; }
+    body.lang-en { direction: ltr; }
+    body.lang-ar { direction: rtl; }
+    body.lang-ar .divider { background: linear-gradient(270deg, var(--gold), transparent); margin-right: 0; }
+  </style>
+</head>
+<body class="lang-fr">
+
+<!-- FLOATING WHATSAPP -->
+<a href="https://wa.me/212613688753?text=Bonjour%20SmartWeb!%20Je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20la%20cr%C3%A9ation%20d%27un%20site%20web." class="floating-wa" target="_blank" rel="noopener" aria-label="WhatsApp">
+  <span>💬</span>
+  <span class="floating-wa-tooltip">Contactez-nous!</span>
+</a>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu">
+  <button class="mobile-close" onclick="closeMobileMenu()">✕</button>
+  <a href="#about" onclick="closeMobileMenu()">
+    <span class="inline-lang lang-fr">À propos</span>
+    <span class="inline-lang lang-en">About</span>
+    <span class="inline-lang lang-ar">من نحن</span>
+  </a>
+  <a href="#services" onclick="closeMobileMenu()">
+    <span class="inline-lang lang-fr">Services</span>
+    <span class="inline-lang lang-en">Services</span>
+    <span class="inline-lang lang-ar">خدماتنا</span>
+  </a>
+  <a href="#pricing" onclick="closeMobileMenu()">
+    <span class="inline-lang lang-fr">Tarifs</span>
+    <span class="inline-lang lang-en">Pricing</span>
+    <span class="inline-lang lang-ar">الأسعار</span>
+  </a>
+  <a href="#testimonials" onclick="closeMobileMenu()">
+    <span class="inline-lang lang-fr">Avis</span>
+    <span class="inline-lang lang-en">Reviews</span>
+    <span class="inline-lang lang-ar">آراء العملاء</span>
+  </a>
+  <a href="#contact" onclick="closeMobileMenu()">
+    <span class="inline-lang lang-fr">Contact</span>
+    <span class="inline-lang lang-en">Contact</span>
+    <span class="inline-lang lang-ar">اتصل بنا</span>
+  </a>
+</div>
+
+<!-- NAVBAR -->
+<nav id="navbar">
+  <div class="container nav-inner">
+    <a href="#" class="logo">
+      <div class="logo-icon">S</div>
+      Smart<span>Web</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#about">
+        <span class="inline-lang lang-fr">À propos</span>
+        <span class="inline-lang lang-en">About</span>
+        <span class="inline-lang lang-ar">من نحن</span>
+      </a></li>
+      <li><a href="#services">
+        <span class="inline-lang lang-fr">Services</span>
+        <span class="inline-lang lang-en">Services</span>
+        <span class="inline-lang lang-ar">خدماتنا</span>
+      </a></li>
+      <li><a href="#pricing">
+        <span class="inline-lang lang-fr">Tarifs</span>
+        <span class="inline-lang lang-en">Pricing</span>
+        <span class="inline-lang lang-ar">الأسعار</span>
+      </a></li>
+      <li><a href="#testimonials">
+        <span class="inline-lang lang-fr">Avis</span>
+        <span class="inline-lang lang-en">Reviews</span>
+        <span class="inline-lang lang-ar">آراء</span>
+      </a></li>
+    </ul>
+    <div class="nav-right">
+      <div class="lang-switch">
+        <button class="lang-btn active" onclick="setLang('fr')">FR</button>
+        <button class="lang-btn" onclick="setLang('en')">EN</button>
+        <button class="lang-btn" onclick="setLang('ar')">ع</button>
+      </div>
+      <a href="https://wa.me/212613688753" target="_blank" class="btn btn-wa" style="padding:10px 20px;font-size:0.85rem;">
+        💬
+        <span class="inline-lang lang-fr">WhatsApp</span>
+        <span class="inline-lang lang-en">WhatsApp</span>
+        <span class="inline-lang lang-ar">واتساب</span>
+      </a>
+      <button class="hamburger" onclick="openMobileMenu()" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<!-- ─── HERO ─── -->
+<section id="hero">
+  <div class="hero-bg"></div>
+  <div class="container">
+    <div class="hero-grid">
+      <div class="hero-content">
+        <div class="hero-badge fade-up">
+          <span></span>
+          <span data-lang="fr">🇲🇦 Spécialiste des sites web au Maroc</span>
+          <span data-lang="en">🇲🇦 Morocco's Web Design Specialist</span>
+          <span data-lang="ar" class="ar">🇲🇦 متخصصون في المواقع الإلكترونية بالمغرب</span>
+        </div>
+        <h1 class="hero-title fade-up delay-1">
+          <span data-lang="fr">Votre Commerce<em>Mérite un Site Web</em>de Qualité.</span>
+          <span data-lang="en">Your Business<em>Deserves a Premium</em>Website.</span>
+          <span data-lang="ar" class="ar">تجارتك تستحق<em>موقعاً احترافياً</em>يليق بها.</span>
+        </h1>
+        <p class="hero-desc fade-up delay-2">
+          <span data-lang="fr">SmartWeb crée des sites web modernes et professionnels pour les commerces marocains. Boutiques, restaurants, salons, cliniques — nous donnons vie à votre présence en ligne.</span>
+          <span data-lang="en">SmartWeb builds modern, high-converting websites for Moroccan businesses. Shops, restaurants, salons, clinics — we bring your online presence to life.</span>
+          <span data-lang="ar" class="ar">SmartWeb يصمم مواقع إلكترونية عصرية واحترافية للتجارات المغربية. محلات، مطاعم، صالونات، عيادات — نُحيي حضورك الرقمي.</span>
+        </p>
+        <div class="hero-cta fade-up delay-3">
+          <a href="https://wa.me/212613688753?text=Bonjour%2C%20je%20veux%20cr%C3%A9er%20un%20site%20web!" target="_blank" class="btn btn-wa">
+            💬
+            <span data-lang="fr">Démarrer sur WhatsApp</span>
+            <span data-lang="en">Start on WhatsApp</span>
+            <span data-lang="ar" class="ar">ابدأ عبر واتساب</span>
+          </a>
+          <a href="#services" class="btn btn-outline">
+            <span data-lang="fr">Voir nos services</span>
+            <span data-lang="en">View Services</span>
+            <span data-lang="ar" class="ar">اكتشف خدماتنا</span>
+          </a>
+        </div>
+        <div class="hero-stats fade-up delay-4">
+          <div>
+            <div class="stat-num">50+</div>
+            <div class="stat-lbl">
+              <span data-lang="fr">Sites réalisés</span>
+              <span data-lang="en">Sites delivered</span>
+              <span data-lang="ar" class="ar">موقع منجز</span>
+            </div>
+          </div>
+          <div>
+            <div class="stat-num">100%</div>
+            <div class="stat-lbl">
+              <span data-lang="fr">Clients satisfaits</span>
+              <span data-lang="en">Happy clients</span>
+              <span data-lang="ar" class="ar">عملاء راضون</span>
+            </div>
+          </div>
+          <div>
+            <div class="stat-num">7j</div>
+            <div class="stat-lbl">
+              <span data-lang="fr">Délai livraison</span>
+              <span data-lang="en">Delivery time</span>
+              <span data-lang="ar" class="ar">مدة التسليم</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="hero-visual fade-right delay-2">
+        <div class="hero-mockup">
+          <div class="mockup-bar">
+            <div class="mockup-dot" style="background:#ff5f57"></div>
+            <div class="mockup-dot" style="background:#ffbd2e"></div>
+            <div class="mockup-dot" style="background:#28c840"></div>
+            <div style="flex:1;height:8px;background:var(--mid-gray);border-radius:4px;margin-left:10px;"></div>
+          </div>
+          <div class="mockup-content">
+            🌐
+            <div style="position:absolute;bottom:30px;left:50%;transform:translateX(-50%);text-align:center;">
+              <div style="font-family:'Playfair Display',serif;font-size:1.4rem;font-weight:700;color:var(--gold);">SmartWeb</div>
+              <div style="font-size:0.75rem;color:var(--text-muted);margin-top:4px;">Votre Présence Digitale</div>
+            </div>
+          </div>
+        </div>
+        <div class="floating-card fc1 fade-up delay-4">
+          <div class="fc-icon">⭐</div>
+          <div class="fc-title">4.9/5</div>
+          <div class="fc-sub">Note moyenne clients</div>
+        </div>
+        <div class="floating-card fc2 fade-up delay-5">
+          <div class="fc-icon">🚀</div>
+          <div class="fc-title">Livraison 7 jours</div>
+          <div class="fc-sub">Site prêt rapidement</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── ABOUT ─── -->
+<section id="about">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-img-wrap fade-left">
+        <div class="about-img">👨‍💻</div>
+        <div class="about-badge">
+          <span class="num">50+</span>
+          <span class="lbl" data-lang="fr">Projets livrés</span>
+          <span class="lbl" data-lang="en">Projects done</span>
+          <span class="lbl" data-lang="ar" style="font-family:'Amiri',serif;">مشروع منجز</span>
+        </div>
+      </div>
+      <div class="about-text fade-right">
+        <div class="tag">
+          <span data-lang="fr">À propos de SmartWeb</span>
+          <span data-lang="en">About SmartWeb</span>
+          <span data-lang="ar" class="ar">من نحن</span>
+        </div>
+        <div class="ornament">✦ ❖ ✦</div>
+        <h2 class="section-title">
+          <span data-lang="fr">Nous transformons votre commerce en <span class="gold">marque digitale</span></span>
+          <span data-lang="en">We turn your business into a <span class="gold">digital brand</span></span>
+          <span data-lang="ar" class="ar">نحول تجارتك إلى <span class="gold">علامة رقمية</span></span>
+        </h2>
+        <div class="divider"></div>
+        <p style="color:var(--text-muted);font-size:0.95rem;margin-bottom:10px;">
+          <span data-lang="fr">SmartWeb est une agence web spécialisée dans la création de sites web pour les commerces et entreprises marocaines. Chaque site est conçu sur mesure pour refléter l'identité unique de votre commerce, attirer vos clients et booster vos ventes.</span>
+          <span data-lang="en">SmartWeb is a web agency specialized in building websites for Moroccan businesses and shops. Every site is crafted to reflect your brand, attract customers, and drive sales.</span>
+          <span data-lang="ar" class="ar">SmartWeb وكالة رقمية متخصصة في إنشاء مواقع إلكترونية للتجارات والمؤسسات المغربية. كل موقع مصمم خصيصاً ليعكس هوية تجارتك ويجذب العملاء.</span>
+        </p>
+        <div class="about-features">
+          <div class="af-item fade-up delay-1">
+            <div class="af-icon">⚡</div>
+            <div>
+              <div class="af-title">
+                <span data-lang="fr">Livraison rapide — 7 jours</span>
+                <span data-lang="en">Fast Delivery — 7 days</span>
+                <span data-lang="ar" class="ar">تسليم سريع — 7 أيام</span>
+              </div>
+              <div class="af-desc">
+                <span data-lang="fr">Votre site web prêt en une semaine, sans compromis sur la qualité.</span>
+                <span data-lang="en">Your website ready in one week, no compromise on quality.</span>
+                <span data-lang="ar" class="ar">موقعك جاهز في أسبوع واحد بدون تنازل عن الجودة.</span>
+              </div>
+            </div>
+          </div>
+          <div class="af-item fade-up delay-2">
+            <div class="af-icon">📱</div>
+            <div>
+              <div class="af-title">
+                <span data-lang="fr">Design 100% responsive</span>
+                <span data-lang="en">100% Responsive Design</span>
+                <span data-lang="ar" class="ar">تصميم متجاوب 100%</span>
+              </div>
+              <div class="af-desc">
+                <span data-lang="fr">Parfait sur mobile, tablette et ordinateur — vos clients vous trouvent partout.</span>
+                <span data-lang="en">Perfect on mobile, tablet and desktop — your clients find you everywhere.</span>
+                <span data-lang="ar" class="ar">مثالي على الهاتف والتابلت والكمبيوتر — عملاؤك يجدونك في كل مكان.</span>
+              </div>
+            </div>
+          </div>
+          <div class="af-item fade-up delay-3">
+            <div class="af-icon">🔍</div>
+            <div>
+              <div class="af-title">
+                <span data-lang="fr">Optimisé SEO Google</span>
+                <span data-lang="en">Google SEO Optimized</span>
+                <span data-lang="ar" class="ar">محسّن لمحركات البحث</span>
+              </div>
+              <div class="af-desc">
+                <span data-lang="fr">Votre site bien référencé sur Google pour attirer plus de clients organiquement.</span>
+                <span data-lang="en">Your site well-ranked on Google to attract more customers organically.</span>
+                <span data-lang="ar" class="ar">موقعك في مقدمة نتائج جوجل لجذب المزيد من العملاء.</span>
+              </div>
+            </div>
+          </div>
+          <div class="af-item fade-up delay-4">
+            <div class="af-icon">🎨</div>
+            <div>
+              <div class="af-title">
+                <span data-lang="fr">Design sur mesure</span>
+                <span data-lang="en">Custom Design</span>
+                <span data-lang="ar" class="ar">تصميم مخصص</span>
+              </div>
+              <div class="af-desc">
+                <span data-lang="fr">Chaque site est unique et adapté à votre secteur d'activité et votre style.</span>
+                <span data-lang="en">Every site is unique and tailored to your industry and brand style.</span>
+                <span data-lang="ar" class="ar">كل موقع فريد ومصمم خصيصاً لقطاعك وأسلوبك.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── SERVICES ─── -->
+<section id="services">
+  <div class="container">
+    <div class="services-intro">
+      <div class="tag fade-up">
+        <span data-lang="fr">Nos Services</span>
+        <span data-lang="en">Our Services</span>
+        <span data-lang="ar" class="ar">خدماتنا</span>
+      </div>
+      <div class="ornament fade-up">✦ ❖ ✦</div>
+      <h2 class="section-title fade-up">
+        <span data-lang="fr">Sites web pour <span class="gold">chaque type</span> de commerce</span>
+        <span data-lang="en">Websites for <span class="gold">every type</span> of business</span>
+        <span data-lang="ar" class="ar">مواقع لكل أنواع <span class="gold">التجارات</span></span>
+      </h2>
+      <div class="divider fade-up"></div>
+      <p class="section-sub fade-up">
+        <span data-lang="fr">Quelle que soit votre activité, nous créons un site qui vous ressemble et qui convertit vos visiteurs en clients fidèles.</span>
+        <span data-lang="en">Whatever your business, we create a site that reflects you and converts visitors into loyal customers.</span>
+        <span data-lang="ar" class="ar">مهما كان نشاطك التجاري، نصمم لك موقعاً يعبر عنك ويحول الزوار إلى عملاء دائمين.</span>
+      </p>
+    </div>
+
+    <div class="services-grid">
+      <!-- Boutiques -->
+      <div class="service-card fade-up delay-1">
+        <div class="service-img">👗</div>
+        <div class="service-niche">
+          <span data-lang="fr">Mode & Accessoires</span>
+          <span data-lang="en">Fashion & Accessories</span>
+          <span data-lang="ar" class="ar">الملابس والاكسسوارات</span>
+        </div>
+        <h3 class="service-title">
+          <span data-lang="fr">Boutiques & Prêt-à-porter</span>
+          <span data-lang="en">Clothing & Fashion Stores</span>
+          <span data-lang="ar" class="ar">محلات الملابس والأزياء</span>
+        </h3>
+        <p class="service-desc">
+          <span data-lang="fr">Un site élégant avec catalogue produits, lookbook, et option de commande WhatsApp. Votre boutique accessible 24h/24.</span>
+          <span data-lang="en">An elegant site with product catalogue, lookbook, and WhatsApp ordering. Your shop open 24/7.</span>
+          <span data-lang="ar" class="ar">موقع أنيق بكتالوج المنتجات وإمكانية الطلب عبر واتساب. محلك مفتوح على مدار الساعة.</span>
+        </p>
+        <ul class="service-features">
+          <li><span data-lang="fr">Galerie de produits professionnelle</span><span data-lang="en">Professional product gallery</span><span data-lang="ar" class="ar">معرض منتجات احترافي</span></li>
+          <li><span data-lang="fr">Intégration commandes WhatsApp</span><span data-lang="en">WhatsApp order integration</span><span data-lang="ar" class="ar">ربط الطلبات بواتساب</span></li>
+          <li><span data-lang="fr">Style moderne ou traditionnel</span><span data-lang="en">Modern or traditional style</span><span data-lang="ar" class="ar">أسلوب عصري أو تقليدي</span></li>
+        </ul>
+      </div>
+
+      <!-- Food -->
+      <div class="service-card fade-up delay-2">
+        <div class="service-img">🍔</div>
+        <div class="service-niche">
+          <span data-lang="fr">Restauration & Food</span>
+          <span data-lang="en">Food & Restaurants</span>
+          <span data-lang="ar" class="ar">المطاعم والسناك</span>
+        </div>
+        <h3 class="service-title">
+          <span data-lang="fr">Restaurants, Snacks & Cafés</span>
+          <span data-lang="en">Restaurants, Snacks & Cafés</span>
+          <span data-lang="ar" class="ar">مطاعم وسناك وكافيهات</span>
+        </h3>
+        <p class="service-desc">
+          <span data-lang="fr">Menu numérique, horaires, localisation Google Maps, et formulaire de réservation. Attirez plus de clients locaux.</span>
+          <span data-lang="en">Digital menu, opening hours, Google Maps, and reservation form. Attract more local customers.</span>
+          <span data-lang="ar" class="ar">قائمة رقمية، أوقات العمل، خريطة جوجل ونموذج حجز. اجذب المزيد من العملاء المحليين.</span>
+        </p>
+        <ul class="service-features">
+          <li><span data-lang="fr">Menu numérique avec photos HD</span><span data-lang="en">Digital menu with HD photos</span><span data-lang="ar" class="ar">قائمة رقمية بصور عالية الجودة</span></li>
+          <li><span data-lang="fr">Réservation & commande en ligne</span><span data-lang="en">Online booking & ordering</span><span data-lang="ar" class="ar">حجز وطلب عبر الإنترنت</span></li>
+          <li><span data-lang="fr">Intégration Google Maps</span><span data-lang="en">Google Maps integration</span><span data-lang="ar" class="ar">ربط خرائط جوجل</span></li>
+        </ul>
+      </div>
+
+      <!-- Beauty -->
+      <div class="service-card fade-up delay-3">
+        <div class="service-img">💄</div>
+        <div class="service-niche">
+          <span data-lang="fr">Beauté & Bien-être</span>
+          <span data-lang="en">Beauty & Wellness</span>
+          <span data-lang="ar" class="ar">التجميل والعناية</span>
+        </div>
+        <h3 class="service-title">
+          <span data-lang="fr">Salons de Beauté & Spa</span>
+          <span data-lang="en">Beauty Salons & Spas</span>
+          <span data-lang="ar" class="ar">صالونات التجميل والسبا</span>
+        </h3>
+        <p class="service-desc">
+          <span data-lang="fr">Site luxueux avec galerie avant/après, liste de services, et prise de rendez-vous directe. Fidélisez votre clientèle féminine.</span>
+          <span data-lang="en">Luxury site with before/after gallery, service list, and direct appointment booking. Build client loyalty.</span>
+          <span data-lang="ar" class="ar">موقع فاخر بمعرض قبل/بعد، قائمة الخدمات وحجز مواعيد مباشر. بني ولاء عملاؤك.</span>
+        </p>
+        <ul class="service-features">
+          <li><span data-lang="fr">Galerie transformations avant/après</span><span data-lang="en">Before/after transformation gallery</span><span data-lang="ar" class="ar">معرض قبل/بعد</span></li>
+          <li><span data-lang="fr">Prise de RDV WhatsApp</span><span data-lang="en">WhatsApp appointment booking</span><span data-lang="ar" class="ar">حجز مواعيد عبر واتساب</span></li>
+          <li><span data-lang="fr">Design féminin & élégant</span><span data-lang="en">Feminine & elegant design</span><span data-lang="ar" class="ar">تصميم أنثوي وأنيق</span></li>
+        </ul>
+      </div>
+
+      <!-- Barber -->
+      <div class="service-card fade-up delay-1">
+        <div class="service-img">✂️</div>
+        <div class="service-niche">
+          <span data-lang="fr">Coiffure & Barbier</span>
+          <span data-lang="en">Barber & Hairdresser</span>
+          <span data-lang="ar" class="ar">الحلاقة والبربر</span>
+        </div>
+        <h3 class="service-title">
+          <span data-lang="fr">Barbiers & Salons de Coiffure</span>
+          <span data-lang="en">Barbers & Hair Salons</span>
+          <span data-lang="ar" class="ar">محلات الحلاقة والكوافير</span>
+        </h3>
+        <p class="service-desc">
+          <span data-lang="fr">Site avec galerie de coupes, tarifs, équipe, et réservation. Style urbain moderne ou traditionnel marocain.</span>
+          <span data-lang="en">Site with haircut gallery, pricing, team, and booking. Modern urban or traditional Moroccan style.</span>
+          <span data-lang="ar" class="ar">موقع بمعرض القصات والأسعار والفريق والحجز. أسلوب عصري أو مغربي تقليدي.</span>
+        </p>
+        <ul class="service-features">
+          <li><span data-lang="fr">Portfolio des coupes tendances</span><span data-lang="en">Trendy haircut portfolio</span><span data-lang="ar" class="ar">معرض أحدث القصات العصرية</span></li>
+          <li><span data-lang="fr">Tarifs & équipe présentés</span><span data-lang="en">Pricing & team showcase</span><span data-lang="ar" class="ar">عرض الأسعار والفريق</span></li>
+          <li><span data-lang="fr">Réservation facile</span><span data-lang="en">Easy booking</span><span data-lang="ar" class="ar">حجز سهل ومريح</span></li>
+        </ul>
+      </div>
+
+      <!-- Clinic -->
+      <div class="service-card fade-up delay-2">
+        <div class="service-img">🏥</div>
+        <div class="service-niche">
+          <span data-lang="fr">Médical & Cliniques</span>
+          <span data-lang="en">Medical & Clinics</span>
+          <span data-lang="ar" class="ar">الطب والعيادات</span>
+        </div>
+        <h3 class="service-title">
+          <span data-lang="fr">Cliniques & Cabinets Médicaux</span>
+          <span data-lang="en">Clinics & Medical Offices</span>
+          <span data-lang="ar" class="ar">العيادات والمراكز الطبية</span>
+        </h3>
+        <p class="service-desc">
+          <span data-lang="fr">Site professionnel avec spécialités, équipe médicale, prise de RDV en ligne. Rassurez vos patients avant leur visite.</span>
+          <span data-lang="en">Professional site with specialties, medical team, and online appointment booking. Reassure patients before their visit.</span>
+          <span data-lang="ar" class="ar">موقع احترافي بالتخصصات والفريق الطبي وحجز المواعيد. طمّن مرضاك قبل زيارتهم.</span>
+        </p>
+        <ul class="service-features">
+          <li><span data-lang="fr">Présentation équipe médicale</span><span data-lang="en">Medical team presentation</span><span data-lang="ar" class="ar">تقديم الفريق الطبي</span></li>
+          <li><span data-lang="fr">Prise de RDV en ligne</span><span data-lang="en">Online appointment system</span><span data-lang="ar" class="ar">نظام حجز مواعيد إلكتروني</span></li>
+          <li><span data-lang="fr">Design professionnel & rassurant</span><span data-lang="en">Professional & reassuring design</span><span data-lang="ar" class="ar">تصميم احترافي وموثوق</span></li>
+        </ul>
+      </div>
+
+      <!-- Furniture -->
+      <div class="service-card fade-up delay-3">
+        <div class="service-img">🛋️</div>
+        <div class="service-niche">
+          <span data-lang="fr">Mobilier & Décoration</span>
+          <span data-lang="en">Furniture & Decor</span>
+          <span data-lang="ar" class="ar">الأثاث والديكور</span>
+        </div>
+        <h3 class="service-title">
+          <span data-lang="fr">Magasins de Meubles & Déco</span>
+          <span data-lang="en">Furniture & Decor Stores</span>
+          <span data-lang="ar" class="ar">محلات الأثاث والديكور</span>
+        </h3>
+        <p class="service-desc">
+          <span data-lang="fr">Site catalogue avec galerie produits haut de gamme, demandes de devis et showroom virtuel. Inspirez vos clients.</span>
+          <span data-lang="en">Catalogue site with premium product gallery, quote requests, and virtual showroom. Inspire your customers.</span>
+          <span data-lang="ar" class="ar">موقع كتالوج بمعرض منتجات فاخر وطلب عروض أسعار وصالة عرض افتراضية. ألهم عملاءك.</span>
+        </p>
+        <ul class="service-features">
+          <li><span data-lang="fr">Galerie showroom haut de gamme</span><span data-lang="en">Premium showroom gallery</span><span data-lang="ar" class="ar">معرض صالة عرض فاخر</span></li>
+          <li><span data-lang="fr">Demandes de devis WhatsApp</span><span data-lang="en">WhatsApp quote requests</span><span data-lang="ar" class="ar">طلب عروض أسعار عبر واتساب</span></li>
+          <li><span data-lang="fr">Présentation collections saisonnières</span><span data-lang="en">Seasonal collection showcase</span><span data-lang="ar" class="ar">عرض المجموعات الموسمية</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <div style="text-align:center;" class="fade-up">
+      <a href="https://wa.me/212613688753?text=Bonjour%2C%20je%20voudrais%20discuter%20de%20mon%20projet%20web!" target="_blank" class="btn btn-gold" style="font-size:1rem;padding:18px 36px;">
+        💬
+        <span data-lang="fr">Discuter de mon projet</span>
+        <span data-lang="en">Discuss my project</span>
+        <span data-lang="ar" class="ar">ناقش مشروعي</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ─── PRICING ─── -->
+<section id="pricing">
+  <div class="container">
+    <div class="pricing-intro">
+      <div class="tag fade-up">
+        <span data-lang="fr">Nos Tarifs</span>
+        <span data-lang="en">Pricing</span>
+        <span data-lang="ar" class="ar">الأسعار</span>
+      </div>
+      <div class="ornament fade-up">✦ ❖ ✦</div>
+      <h2 class="section-title fade-up">
+        <span data-lang="fr">Tarifs <span class="gold">transparents</span> & accessibles</span>
+        <span data-lang="en"><span class="gold">Transparent</span> & accessible pricing</span>
+        <span data-lang="ar" class="ar">أسعار <span class="gold">شفافة</span> وفي المتناول</span>
+      </h2>
+      <div class="divider fade-up"></div>
+      <p class="section-sub fade-up">
+        <span data-lang="fr">Des prix adaptés à chaque type de projet. Le prix peut être négocié selon vos besoins spécifiques.</span>
+        <span data-lang="en">Prices adapted to every project type. Price is negotiable based on your specific needs.</span>
+        <span data-lang="ar" class="ar">أسعار مناسبة لكل نوع من المشاريع. السعر قابل للتفاوض حسب احتياجاتك.</span>
+      </p>
+    </div>
+
+    <div class="pricing-grid">
+      <!-- Starter -->
+      <div class="pricing-card fade-left delay-1">
+        <div class="pricing-plan">
+          <span data-lang="fr">Petit Commerce</span>
+          <span data-lang="en">Small Business</span>
+          <span data-lang="ar" class="ar">تجارة صغيرة</span>
+        </div>
+        <div class="pricing-price">
+          <span class="pricing-currency">1500</span> DH
+        </div>
+        <div class="pricing-period">
+          <span data-lang="fr">paiement unique</span>
+          <span data-lang="en">one-time payment</span>
+          <span data-lang="ar" class="ar">دفعة واحدة</span>
+        </div>
+        <p class="pricing-desc">
+          <span data-lang="fr">Idéal pour les boutiques, snacks, salons et petits commerces locaux qui veulent une présence en ligne professionnelle.</span>
+          <span data-lang="en">Ideal for shops, snacks, salons and small local businesses wanting a professional online presence.</span>
+          <span data-lang="ar" class="ar">مثالي للمحلات والسناك والصالونات والتجارات الصغيرة التي تريد حضوراً رقمياً احترافياً.</span>
+        </p>
+        <ul class="pricing-list">
+          <li><span>✦</span>
+            <span data-lang="fr">Site vitrine 5 pages</span>
+            <span data-lang="en">5-page showcase website</span>
+            <span data-lang="ar" class="ar">موقع عرض 5 صفحات</span>
+          </li>
+          <li><span>✦</span>
+            <span data-lang="fr">Design moderne & responsive</span>
+            <span data-lang="en">Modern & responsive design</span>
+            <span data-lang="ar" class="ar">تصميم عصري ومتجاوب</span>
+          </li>
+          <li><span>✦</span>
+            <span data-lang="fr">Intégration WhatsApp</span>
+            <span data-lang="en">WhatsApp integration</span>
+            <span data-lang="ar" class="ar">ربط واتساب</span>
+          </li>
+          <li><span>✦</span>
+            <span data-lang="fr">SEO de base Google</span>
+            <span data-lang="en">Basic Google SEO</span>
+            <span data-lang="ar" class="ar">تحسين جوجل الأساسي</span>
+          </li>
+          <li><span>✦</span>
+            <span data-lang="fr">Livraison en 7 jours</span>
+            <span data-lang="en">Delivery in 7 days</span>
+            <span data-lang="ar" class="ar">تسليم في 7 أيام</span>
+          </li>
+          <li><span>✦</span>
+            <span data-lang="fr">Formation utilisation incluse</span>
+            <span data-lang="en">Usage training included</span>
+            <span data-lang="ar" class="ar">تدريب الاستخدام مشمول</span>
+          </li>
+        </ul>
+        <a href="https://wa.me/212613688753?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20le%20pack%20Petit%20Commerce%201500%20DH" target="_blank" class="btn btn-outline" style="width:100%;justify-content:center;">
+          <span data-lang="fr">Commencer maintenant</span>
+          <span data-lang="en">Get started</span>
+          <span data-lang="ar" class="ar">ابدأ الآن</span>
+        </a>
+      </div>
+
+      <!-- Premium -->
+      <div class="pricing-card featured fade-right delay-2">
+        <div class="pricing-badge">
+          <span data-lang="fr">POPULAIRE</span>
+          <span data-lang="en">POPULAR</span>
+          <span data-lang="ar" class="ar">الأكثر طلباً</span>
+        </div>
+        <div class="pricing-plan">
+          <span data-lang="fr">Grande Entreprise</span>
+          <span data-lang="en">Large Company</span>
+          <span data-lang="ar" class="ar">شركة كبيرة</span>
+        </div>
+        <div class="pricing-price">
+          <span class="pricing-currency">2500</span> DH
+        </div>
+        <div class="pricing-period">
+          <span data-lang="fr">paiement unique</span>
+          <span data-lang="en">one-time payment</span>
+          <span data-lang="ar" class="ar">دفعة واحدة</span>
+        </div>
+        <p class="pricing-desc">
+          <span data-lang="fr">Pour les entreprises et cliniques qui veulent un site complet, professionnel et performant avec toutes les fonctionnalités avancées.</span>
+          <span data-lang="en">For companies and clinics wanting a complete, professional, high-performance site with all advanced features.</span>
+          <span data-lang="ar" class="ar">للشركات والعيادات التي تريد موقعاً متكاملاً واحترافياً بكل الميزات المتقدمة.</span>
+        </p>
+        <ul class="pricing-list">
+          <li><span>✦</span>
+            <span data-lang="fr">Site complet 10+ pages</span>
+            <span data-lang="en">Complete 10+ page site</span>
+            <span data-lang="ar" class="ar">موقع متكامل +10 صفحات</span>
+          </li>
+          <li><span>✦</span>
+            <span data-lang="fr">Design premium sur mesure</span>
+            <span data-lang="en">Custom premium design</span>
+            <span data-lang="ar" class="ar">تصميم فاخر مخصص</span>
+          </li>
+          <li><span>✦</span>
+            <span data-lang="fr">Catalogue produits avancé</span>
+            <span data-lang="en">Advanced product catalogue</span>
+            <span data-lang="ar" class="ar">كتالوج منتجات متقدم</span>
+          </li>
+          <li><span>✦</span>
+            <span data-lang="fr">SEO avancé + Analytics</span>
+            <span data-lang="en">Advanced SEO + Analytics</span>
+            <span data-lang="ar" class="ar">SEO متقدم + تحليلات</span>
+          </li>
+          <li><span>✦</span>
+            <span data-lang="fr">Multi-langues (AR/FR/EN)</span>
+            <span data-lang="en">Multi-language (AR/FR/EN)</span>
+            <span data-lang="ar" class="ar">متعدد اللغات (ع/ف/إ)</span>
+          </li>
+          <li><span>✦</span>
+            <span data-lang="fr">Support 3 mois inclus</span>
+            <span data-lang="en">3-month support included</span>
+            <span data-lang="ar" class="ar">دعم تقني 3 أشهر مشمول</span>
+          </li>
+        </ul>
+        <a href="https://wa.me/212613688753?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20le%20pack%20Grande%20Entreprise%202500%20DH" target="_blank" class="btn btn-gold" style="width:100%;justify-content:center;">
+          <span data-lang="fr">Commencer maintenant</span>
+          <span data-lang="en">Get started</span>
+          <span data-lang="ar" class="ar">ابدأ الآن</span>
+        </a>
+      </div>
+    </div>
+
+    <p class="pricing-note fade-up">
+      <span data-lang="fr">💡 <strong>Prix négociable</strong> — Contactez-nous pour un devis personnalisé selon votre projet.</span>
+      <span data-lang="en">💡 <strong>Price negotiable</strong> — Contact us for a custom quote based on your project.</span>
+      <span data-lang="ar" class="ar">💡 <strong>السعر قابل للتفاوض</strong> — تواصل معنا للحصول على عرض أسعار مخصص لمشروعك.</span>
+    </p>
+  </div>
+</section>
+
+<!-- ─── TESTIMONIALS ─── -->
+<section id="testimonials">
+  <div class="container">
+    <div class="testi-intro">
+      <div class="tag fade-up">
+        <span data-lang="fr">Avis Clients</span>
+        <span data-lang="en">Client Reviews</span>
+        <span data-lang="ar" class="ar">آراء العملاء</span>
+      </div>
+      <div class="ornament fade-up">✦ ❖ ✦</div>
+      <h2 class="section-title fade-up">
+        <span data-lang="fr">Ce que disent nos <span class="gold">clients</span></span>
+        <span data-lang="en">What our <span class="gold">clients</span> say</span>
+        <span data-lang="ar" class="ar">ماذا يقول <span class="gold">عملاؤنا</span></span>
+      </h2>
+      <div class="divider fade-up"></div>
+    </div>
+
+    <div class="testi-grid">
+      <!-- 1 -->
+      <div class="testi-card fade-up delay-1">
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-text">
+          <span data-lang="fr">"SmartWeb a créé un site magnifique pour ma boutique de vêtements à Casablanca. En 2 semaines, j'ai reçu plus de 30 nouvelles commandes via WhatsApp ! Le design est moderne et mes clients adorent."</span>
+          <span data-lang="en">"SmartWeb created a stunning website for my clothing boutique in Casablanca. Within 2 weeks, I received 30+ new orders through WhatsApp! The design is modern and my clients love it."</span>
+          <span data-lang="ar" class="ar">"SmartWeb صمم موقعاً رائعاً لمحل ملابسي في الدار البيضاء. في أسبوعين وصلني أكثر من 30 طلب عبر واتساب! التصميم عصري وعملاؤي يحبونه."</span>
+        </p>
+        <div class="testi-author">
+          <div class="testi-avatar">ف</div>
+          <div>
+            <div class="testi-name">Fatima Zahra</div>
+            <div class="testi-role">
+              <span data-lang="fr">Boutique Mode — Casablanca</span>
+              <span data-lang="en">Fashion Boutique — Casablanca</span>
+              <span data-lang="ar" class="ar">بوتيك أزياء — الدار البيضاء</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 2 -->
+      <div class="testi-card fade-up delay-2">
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-text">
+          <span data-lang="fr">"Mon restaurant avait besoin d'un site avec le menu numérique. SmartWeb l'a fait parfaitement, très beau design et livré en moins d'une semaine. Vraiment professionnel, je recommande !"</span>
+          <span data-lang="en">"My restaurant needed a site with a digital menu. SmartWeb did it perfectly — beautiful design delivered in under a week. Truly professional, highly recommend!"</span>
+          <span data-lang="ar" class="ar">"مطعمي كان يحتاج موقعاً بقائمة رقمية. SmartWeb نفذه بشكل رائع وتصميم جميل في أقل من أسبوع. محترف جداً، أوصي به!"</span>
+        </p>
+        <div class="testi-author">
+          <div class="testi-avatar">ي</div>
+          <div>
+            <div class="testi-name">Youssef Amrani</div>
+            <div class="testi-role">
+              <span data-lang="fr">Restaurant — Marrakech</span>
+              <span data-lang="en">Restaurant — Marrakech</span>
+              <span data-lang="ar" class="ar">مطعم — مراكش</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 3 -->
+      <div class="testi-card fade-up delay-3">
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-text">
+          <span data-lang="fr">"J'avais peur que ça soit compliqué, mais SmartWeb m'a guidée tout au long du processus. Mon salon de beauté a maintenant un site luxueux qui attire beaucoup de nouvelles clientes. Merci !"</span>
+          <span data-lang="en">"I was afraid it would be complicated, but SmartWeb guided me through every step. My beauty salon now has a luxury site attracting many new clients. Thank you!"</span>
+          <span data-lang="ar" class="ar">"كنت أخشى أن يكون الأمر معقداً، لكن SmartWeb أرشدني في كل خطوة. صالون التجميل لدي الآن موقع فاخر يجذب الكثير من العميلات الجدد. شكراً!"</span>
+        </p>
+        <div class="testi-author">
+          <div class="testi-avatar">خ</div>
+          <div>
+            <div class="testi-name">Khadija Benali</div>
+            <div class="testi-role">
+              <span data-lang="fr">Salon de beauté — Rabat</span>
+              <span data-lang="en">Beauty Salon — Rabat</span>
+              <span data-lang="ar" class="ar">صالون تجميل — الرباط</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 4 -->
+      <div class="testi-card fade-up delay-1">
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-text">
+          <span data-lang="fr">"Pour mon cabinet dentaire, SmartWeb a créé un site très professionnel qui inspire confiance à mes patients. La prise de RDV en ligne a réduit les appels téléphoniques de 60%. Excellent travail !"</span>
+          <span data-lang="en">"For my dental clinic, SmartWeb created a highly professional site that builds trust with patients. Online booking reduced phone calls by 60%. Excellent work!"</span>
+          <span data-lang="ar" class="ar">"لعيادتي للأسنان، أنشأ SmartWeb موقعاً احترافياً جداً يبني الثقة مع المرضى. الحجز الإلكتروني خفض المكالمات 60%. عمل ممتاز!"</span>
+        </p>
+        <div class="testi-author">
+          <div class="testi-avatar">ك</div>
+          <div>
+            <div class="testi-name">Dr. Karim Idrissi</div>
+            <div class="testi-role">
+              <span data-lang="fr">Cabinet Dentaire — Fès</span>
+              <span data-lang="en">Dental Clinic — Fès</span>
+              <span data-lang="ar" class="ar">عيادة أسنان — فاس</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 5 -->
+      <div class="testi-card fade-up delay-2">
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-text">
+          <span data-lang="fr">"Mon magasin de meubles avait besoin d'un showroom en ligne. SmartWeb l'a rendu magnifique avec de superbes photos de mes produits. Les clients viennent maintenant en sachant exactement ce qu'ils veulent !"</span>
+          <span data-lang="en">"My furniture store needed an online showroom. SmartWeb made it stunning with beautiful product photos. Customers now come in knowing exactly what they want!"</span>
+          <span data-lang="ar" class="ar">"محل أثاثي كان يحتاج صالة عرض رقمية. جعلها SmartWeb رائعة بصور جميلة للمنتجات. العملاء يأتون الآن ويعرفون بالضبط ما يريدون!"</span>
+        </p>
+        <div class="testi-author">
+          <div class="testi-avatar">م</div>
+          <div>
+            <div class="testi-name">Mohamed Tazi</div>
+            <div class="testi-role">
+              <span data-lang="fr">Magasin Meubles — Agadir</span>
+              <span data-lang="en">Furniture Store — Agadir</span>
+              <span data-lang="ar" class="ar">محل أثاث — أكادير</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 6 -->
+      <div class="testi-card fade-up delay-3">
+        <div class="testi-stars">★★★★</div>
+        <p class="testi-text">
+          <span data-lang="fr">"Bon travail dans l'ensemble. Mon snack a un beau site avec le menu et les prix. Quelques petits ajustements ont été nécessaires mais SmartWeb a tout corrigé rapidement. Je recommande."</span>
+          <span data-lang="en">"Good work overall. My snack bar has a nice site with the menu and prices. A few small adjustments were needed but SmartWeb fixed everything quickly. I recommend."</span>
+          <span data-lang="ar" class="ar">"عمل جيد في المجمل. سناكي عنده موقع جميل بالقائمة والأسعار. تطلب الأمر بعض التعديلات الصغيرة لكن SmartWeb صحح كل شيء بسرعة. أوصي به."</span>
+        </p>
+        <div class="testi-author">
+          <div class="testi-avatar">ر</div>
+          <div>
+            <div class="testi-name">Rachid Ouali</div>
+            <div class="testi-role">
+              <span data-lang="fr">Snack — Meknès</span>
+              <span data-lang="en">Snack Bar — Meknès</span>
+              <span data-lang="ar" class="ar">سناك — مكناس</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── INSTAGRAM ─── -->
+<section id="instagram">
+  <div class="container">
+    <div class="insta-intro fade-up">
+      <div class="tag">
+        <span data-lang="fr">Instagram</span>
+        <span data-lang="en">Instagram</span>
+        <span data-lang="ar" class="ar">إنستغرام</span>
+      </div>
+      <div class="ornament">✦ ❖ ✦</div>
+      <h2 class="section-title">
+        <span data-lang="fr">Suivez-nous sur <span class="gold">Instagram</span></span>
+        <span data-lang="en">Follow us on <span class="gold">Instagram</span></span>
+        <span data-lang="ar" class="ar">تابعونا على <span class="gold">إنستغرام</span></span>
+      </h2>
+      <div class="divider" style="margin:16px auto 12px;"></div>
+      <p style="color:var(--text-muted);font-size:0.95rem;margin-bottom:0;">
+        <span data-lang="fr">Découvrez nos dernières réalisations et inspirations</span>
+        <span data-lang="en">Discover our latest projects and inspirations</span>
+        <span data-lang="ar" class="ar">اكتشف أحدث إنجازاتنا وإلهاماتنا</span>
+      </p>
+    </div>
+    <div class="insta-grid fade-up delay-1">
+      <div class="insta-item" onclick="window.open('https://www.instagram.com/smartweb.ai1?igsh=NDY2dWIwaWd1ODQz','_blank')">👗</div>
+      <div class="insta-item" onclick="window.open('https://www.instagram.com/smartweb.ai1?igsh=NDY2dWIwaWd1ODQz','_blank')">🍔</div>
+      <div class="insta-item" onclick="window.open('https://www.instagram.com/smartweb.ai1?igsh=NDY2dWIwaWd1ODQz','_blank')">💄</div>
+      <div class="insta-item" onclick="window.open('https://www.instagram.com/smartweb.ai1?igsh=NDY2dWIwaWd1ODQz','_blank')">✂️</div>
+      <div class="insta-item" onclick="window.open('https://www.instagram.com/smartweb.ai1?igsh=NDY2dWIwaWd1ODQz','_blank')">🏥</div>
+      <div class="insta-item" onclick="window.open('https://www.instagram.com/smartweb.ai1?igsh=NDY2dWIwaWd1ODQz','_blank')">🛋️</div>
+    </div>
+    <div class="insta-cta fade-up delay-2">
+      <a href="https://www.instagram.com/smartweb.ai1?igsh=NDY2dWIwaWd1ODQz" target="_blank" rel="noopener" class="btn btn-outline" style="font-size:1rem;padding:16px 36px;">
+        📸
+        <span data-lang="fr">Voir notre Instagram</span>
+        <span data-lang="en">View our Instagram</span>
+        <span data-lang="ar" class="ar">اكتشف إنستغرامنا</span>
+        &nbsp;@smartweb.ai1
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ─── CONTACT ─── -->
+<section id="contact">
+  <div class="container">
+    <div class="contact-inner">
+      <div class="tag fade-up">
+        <span data-lang="fr">Contactez-nous</span>
+        <span data-lang="en">Contact Us</span>
+        <span data-lang="ar" class="ar">اتصل بنا</span>
+      </div>
+      <div class="ornament fade-up">✦ ❖ ✦</div>
+      <h2 class="section-title fade-up">
+        <span data-lang="fr">Prêt à <span class="gold">booster</span> votre commerce?</span>
+        <span data-lang="en">Ready to <span class="gold">boost</span> your business?</span>
+        <span data-lang="ar" class="ar">جاهز ل<span class="gold">تطوير</span> تجارتك؟</span>
+      </h2>
+      <div class="divider fade-up" style="margin:16px auto 20px;"></div>
+      <p class="section-sub fade-up" style="margin:0 auto 36px;">
+        <span data-lang="fr">Contactez-nous maintenant sur WhatsApp pour discuter de votre projet. Réponse garantie en moins d'une heure !</span>
+        <span data-lang="en">Contact us now on WhatsApp to discuss your project. Response guaranteed in under an hour!</span>
+        <span data-lang="ar" class="ar">تواصل معنا الآن عبر واتساب لمناقشة مشروعك. رد مضمون في أقل من ساعة!</span>
+      </p>
+      <div class="fade-up delay-1">
+        <a href="https://wa.me/212613688753?text=Bonjour%20SmartWeb!%20Je%20voudrais%20cr%C3%A9er%20un%20site%20web%20pour%20mon%20commerce." target="_blank" class="contact-wa-btn">
+          <span class="contact-wa-icon">💬</span>
+          <div>
+            <div style="font-size:0.8rem;opacity:0.85;font-weight:500;">
+              <span data-lang="fr">Écrire sur WhatsApp</span>
+              <span data-lang="en">Message on WhatsApp</span>
+              <span data-lang="ar" class="ar">راسلنا عبر واتساب</span>
+            </div>
+            <div>+212 613 688 753</div>
+          </div>
+        </a>
+      </div>
+      <div class="contact-info fade-up delay-2">
+        <div class="ci-item">
+          <div class="ci-icon">📱</div>
+          <div class="ci-label">WhatsApp</div>
+          <div class="ci-value">0613688753</div>
+        </div>
+        <div class="ci-item">
+          <div class="ci-icon">📸</div>
+          <div class="ci-label">Instagram</div>
+          <div class="ci-value"><a href="https://www.instagram.com/smartweb.ai1?igsh=NDY2dWIwaWd1ODQz" target="_blank" style="color:var(--gold);">@smartweb.ai1</a></div>
+        </div>
+        <div class="ci-item">
+          <div class="ci-icon">🌍</div>
+          <div class="ci-label">
+            <span data-lang="fr">Localisation</span>
+            <span data-lang="en">Location</span>
+            <span data-lang="ar" class="ar">الموقع</span>
+          </div>
+          <div class="ci-value">Maroc 🇲🇦</div>
+        </div>
+        <div class="ci-item">
+          <div class="ci-icon">⏰</div>
+          <div class="ci-label">
+            <span data-lang="fr">Disponible</span>
+            <span data-lang="en">Available</span>
+            <span data-lang="ar" class="ar">متاح</span>
+          </div>
+          <div class="ci-value">
+            <span data-lang="fr">7j/7 — 9h-22h</span>
+            <span data-lang="en">7 days — 9am-10pm</span>
+            <span data-lang="ar" class="ar">7 أيام — 9ص-10م</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── FOOTER ─── -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="#" class="logo" style="font-size:1.4rem;">
+          <div class="logo-icon">S</div>
+          Smart<span>Web</span>
+        </a>
+        <p>
+          <span data-lang="fr">Agence web spécialisée dans la création de sites web professionnels pour les commerces et entreprises au Maroc. Des designs modernes, des prix accessibles.</span>
+          <span data-lang="en">Web agency specialized in professional website creation for businesses across Morocco. Modern designs, accessible prices.</span>
+          <span data-lang="ar" class="ar">وكالة رقمية متخصصة في إنشاء مواقع احترافية للتجارات والمؤسسات في المغرب. تصاميم عصرية وأسعار في المتناول.</span>
+        </p>
+        <div class="footer-social">
+          <a href="https://www.instagram.com/smartweb.ai1?igsh=NDY2dWIwaWd1ODQz" target="_blank" class="social-btn" aria-label="Instagram">📸</a>
+          <a href="https://wa.me/212613688753" target="_blank" class="social-btn" aria-label="WhatsApp">💬</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>
+          <span data-lang="fr">Services</span>
+          <span data-lang="en">Services</span>
+          <span data-lang="ar" class="ar">الخدمات</span>
+        </h4>
+        <ul class="footer-links">
+          <li><a href="#services">
+            <span data-lang="fr">Sites Boutiques</span>
+            <span data-lang="en">Shop Websites</span>
+            <span data-lang="ar" class="ar">مواقع المحلات</span>
+          </a></li>
+          <li><a href="#services">
+            <span data-lang="fr">Sites Restaurants</span>
+            <span data-lang="en">Restaurant Websites</span>
+            <span data-lang="ar" class="ar">مواقع المطاعم</span>
+          </a></li>
+          <li><a href="#services">
+            <span data-lang="fr">Sites Salons de Beauté</span>
+            <span data-lang="en">Beauty Salon Websites</span>
+            <span data-lang="ar" class="ar">مواقع صالونات التجميل</span>
+          </a></li>
+          <li><a href="#services">
+            <span data-lang="fr">Sites Cliniques</span>
+            <span data-lang="en">Clinic Websites</span>
+            <span data-lang="ar" class="ar">مواقع العيادات</span>
+          </a></li>
+          <li><a href="#services">
+            <span data-lang="fr">Sites Entreprises</span>
+            <span data-lang="en">Business Websites</span>
+            <span data-lang="ar" class="ar">مواقع الشركات</span>
+          </a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>
+          <span data-lang="fr">Liens</span>
+          <span data-lang="en">Links</span>
+          <span data-lang="ar" class="ar">روابط</span>
+        </h4>
+        <ul class="footer-links">
+          <li><a href="#about">
+            <span data-lang="fr">À propos</span>
+            <span data-lang="en">About</span>
+            <span data-lang="ar" class="ar">من نحن</span>
+          </a></li>
+          <li><a href="#pricing">
+            <span data-lang="fr">Tarifs</span>
+            <span data-lang="en">Pricing</span>
+            <span data-lang="ar" class="ar">الأسعار</span>
+          </a></li>
+          <li><a href="#testimonials">
+            <span data-lang="fr">Avis clients</span>
+            <span data-lang="en">Reviews</span>
+            <span data-lang="ar" class="ar">آراء العملاء</span>
+          </a></li>
+          <li><a href="https://wa.me/212613688753" target="_blank">
+            <span data-lang="fr">Contactez-nous</span>
+            <span data-lang="en">Contact Us</span>
+            <span data-lang="ar" class="ar">اتصل بنا</span>
+          </a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>
+        <span data-lang="fr">© 2025 SmartWeb. Tous droits réservés.</span>
+        <span data-lang="en">© 2025 SmartWeb. All rights reserved.</span>
+        <span data-lang="ar" class="ar">© 2025 SmartWeb. جميع الحقوق محفوظة.</span>
+      </span>
+      <span>
+        <span data-lang="fr">Fait avec ❤️ au <a href="#">Maroc 🇲🇦</a></span>
+        <span data-lang="en">Made with ❤️ in <a href="#">Morocco 🇲🇦</a></span>
+        <span data-lang="ar" class="ar">صُنع بـ ❤️ في <a href="#">المغرب 🇲🇦</a></span>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // ─── LANGUAGE SWITCHER ───
+  function setLang(lang) {
+    document.body.className = 'lang-' + lang;
+    document.documentElement.lang = lang;
+    document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
+    document.querySelectorAll('.lang-btn').forEach(b => b.classList.remove('active'));
+    const btn = document.querySelector(`.lang-btn[onclick="setLang('${lang}')"]`);
+    if (btn) btn.classList.add('active');
+    // fix floating WA tooltip lang
+    const waLink = document.querySelector('.floating-wa');
+    if (lang === 'ar') {
+      waLink.href = "https://wa.me/212613688753?text=مرحباً%20SmartWeb!%20أريد%20إنشاء%20موقع%20لتجارتي.";
+    } else if (lang === 'en') {
+      waLink.href = "https://wa.me/212613688753?text=Hello%20SmartWeb!%20I%27m%20interested%20in%20a%20website.";
+    } else {
+      waLink.href = "https://wa.me/212613688753?text=Bonjour%20SmartWeb!%20Je%20suis%20intéressé(e)%20par%20la%20création%20d%27un%20site%20web.";
+    }
+  }
+
+  // ─── NAVBAR SCROLL ───
+  const navbar = document.getElementById('navbar');
+  window.addEventListener('scroll', () => {
+    navbar.classList.toggle('scrolled', window.scrollY > 50);
+  });
+
+  // ─── MOBILE MENU ───
+  function openMobileMenu() {
+    document.getElementById('mobileMenu').classList.add('open');
+    document.body.style.overflow = 'hidden';
+  }
+  function closeMobileMenu() {
+    document.getElementById('mobileMenu').classList.remove('open');
+    document.body.style.overflow = '';
+  }
+
+  // ─── SCROLL ANIMATIONS ───
+  const animatedEls = document.querySelectorAll('.fade-up, .fade-left, .fade-right');
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+      }
+    });
+  }, { threshold: 0.12 });
+  animatedEls.forEach(el => observer.observe(el));
+
+  // Immediately show hero content
+  document.querySelectorAll('#hero .fade-up, #hero .fade-right').forEach(el => {
+    setTimeout(() => el.classList.add('visible'), 100);
+  });
+</script>
+</body>
+</html>
